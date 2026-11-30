@@ -5444,8 +5444,10 @@
       "llm_unavailable": true
     },
     "elapsed_sec": 3.1,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi tín hiệu RSI quá bán nhưng MACD vẫn bearish, cần kết hợp thêm các chỉ báo khác để xác nhận xu hướng trước khi quyết định giữ vị thế.",
+    "pnl_pct": 0.0,
+    "actual_price_3d": 13250.0
   },
   {
     "ticker": "VIB",
@@ -5517,7 +5519,9 @@
       "key_reason": "RSI 21.2 quá bán nhưng MACD bearish cho tín hiệu giảm ngắn hạn"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi tín hiệu RSI quá bán mạnh nhưng MACD vẫn báo xu hướng giảm, cần kết hợp thêm các chỉ báo khác để xác nhận xu hướng trước khi quyết định giữ vị thế.",
+    "pnl_pct": 0.0,
+    "actual_price_3d": 13250.0
   }
 ]
