@@ -7141,5 +7141,41 @@
     "logged_at": "2026-12-01T08:33:03.084302",
     "resolved": false,
     "ledger_epoch": 2
+  },
+  "FRT_2026-12-02": {
+    "id": "FRT_2026-12-02",
+    "ticker": "FRT",
+    "date": "2026-12-02",
+    "predicted_direction": -1,
+    "predicted_price": 150900.0,
+    "confidence": 22.6,
+    "source": "two_stage",
+    "notes": "stage1_score=3.0 llm=skip",
+    "entry_price": 150900.0,
+    "actual_price_3d": null,
+    "actual_direction": null,
+    "correct": null,
+    "pnl_pct": null,
+    "logged_at": "2026-12-02T00:58:26.323468",
+    "resolved": false,
+    "ledger_epoch": 2
+  },
+  "VIC_2026-12-02": {
+    "id": "VIC_2026-12-02",
+    "ticker": "VIC",
+    "date": "2026-12-02",
+    "predicted_direction": -1,
+    "predicted_price": 237000.0,
+    "confidence": 28.2,
+    "source": "two_stage",
+    "notes": "stage1_score=1.0 llm=skip",
+    "entry_price": 237000.0,
+    "actual_price_3d": null,
+    "actual_direction": null,
+    "correct": null,
+    "pnl_pct": null,
+    "logged_at": "2026-12-02T00:58:32.949720",
+    "resolved": false,
+    "ledger_epoch": 2
   }
 }
