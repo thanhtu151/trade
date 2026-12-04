@@ -1,10 +1,10 @@
 {
   "last_trained": {
-    "MBB": "2026-12-03",
-    "ACB": "2026-12-03",
+    "MBB": "2026-12-04",
+    "ACB": "2026-12-04",
     "VCB": "2026-09-29",
     "TCB": "2026-09-29",
-    "VIC": "2026-12-03",
+    "VIC": "2026-12-04",
     "PC1": "2026-09-29",
     "VRE": "2026-09-29",
     "VND": "2026-09-29",
@@ -25,28 +25,23 @@
     "HDB": "2026-09-28",
     "STB": "2026-09-29",
     "VNM": "2026-09-29",
-    "FRT": "2026-12-03",
+    "FRT": "2026-12-04",
     "HCM": "2026-09-29",
     "DPM": "2026-09-29",
     "SHS": "2026-09-29",
     "DCM": "2026-09-29",
     "DXG": "2026-09-23",
     "SSI": "2026-12-02",
-    "DGC": "2026-12-03"
+    "DGC": "2026-12-04"
   },
   "accuracy_stats": {
     "ACB": {
-      "total_predictions": 24,
-      "accuracy": 0.375,
+      "total_predictions": 25,
+      "accuracy": 0.36,
       "recent_5_accuracy": 0.2,
-      "avg_pnl_pct": -0.564,
+      "avg_pnl_pct": -0.644,
       "trend": "declining",
       "last_5": [
-        {
-          "date": "2026-11-17",
-          "correct": false,
-          "pnl": -3.423
-        },
         {
           "date": "2026-11-20",
           "correct": true,
@@ -66,6 +61,11 @@
           "date": "2026-11-27",
           "correct": false,
           "pnl": -0.513
+        },
+        {
+          "date": "2026-12-01",
+          "correct": false,
+          "pnl": -2.551
         }
       ]
     },
@@ -138,17 +138,12 @@
       ]
     },
     "MBB": {
-      "total_predictions": 21,
-      "accuracy": 0.476,
-      "recent_5_accuracy": 0.2,
-      "avg_pnl_pct": 0.585,
+      "total_predictions": 22,
+      "accuracy": 0.455,
+      "recent_5_accuracy": 0.0,
+      "avg_pnl_pct": 0.509,
       "trend": "declining",
       "last_5": [
-        {
-          "date": "2026-11-20",
-          "correct": true,
-          "pnl": 3.209
-        },
         {
           "date": "2026-11-23",
           "correct": false,
@@ -168,21 +163,21 @@
           "date": "2026-11-30",
           "correct": false,
           "pnl": -0.824
+        },
+        {
+          "date": "2026-12-01",
+          "correct": false,
+          "pnl": -1.093
         }
       ]
     },
     "SSI": {
-      "total_predictions": 24,
-      "accuracy": 0.5,
-      "recent_5_accuracy": 0.6,
-      "avg_pnl_pct": -0.124,
+      "total_predictions": 25,
+      "accuracy": 0.52,
+      "recent_5_accuracy": 0.8,
+      "avg_pnl_pct": -0.056,
       "trend": "improving",
       "last_5": [
-        {
-          "date": "2026-11-20",
-          "correct": false,
-          "pnl": -1.023
-        },
         {
           "date": "2026-11-23",
           "correct": true,
@@ -202,6 +197,11 @@
           "date": "2026-11-30",
           "correct": true,
           "pnl": 0.794
+        },
+        {
+          "date": "2026-12-01",
+          "correct": true,
+          "pnl": 1.571
         }
       ]
     },
@@ -274,17 +274,12 @@
       ]
     },
     "VIC": {
-      "total_predictions": 18,
-      "accuracy": 0.667,
+      "total_predictions": 19,
+      "accuracy": 0.632,
       "recent_5_accuracy": 0.4,
-      "avg_pnl_pct": 1.581,
+      "avg_pnl_pct": 1.36,
       "trend": "declining",
       "last_5": [
-        {
-          "date": "2026-11-20",
-          "correct": false,
-          "pnl": -2.375
-        },
         {
           "date": "2026-11-23",
           "correct": true,
@@ -304,25 +299,30 @@
           "date": "2026-11-30",
           "correct": false,
           "pnl": -0.426
+        },
+        {
+          "date": "2026-12-01",
+          "correct": false,
+          "pnl": -2.609
         }
       ]
     },
     "_overall": {
-      "total": 153,
-      "accuracy": 0.458,
-      "avg_pnl": -0.222,
-      "win_rate": 0.458,
+      "total": 157,
+      "accuracy": 0.452,
+      "avg_pnl": -0.246,
+      "win_rate": 0.452,
       "epoch": 2
     }
   },
-  "updated_at": "2026-12-03T16:02:56.610714",
+  "updated_at": "2026-12-04T16:02:31.778530",
   "last_trained_lstm": {
     "HDB": "2026-08-07",
     "SHS": "2026-09-29",
-    "ACB": "2026-12-03",
+    "ACB": "2026-12-04",
     "PVD": "2026-09-29",
     "POW": "2026-07-31",
-    "VIC": "2026-12-03",
+    "VIC": "2026-12-04",
     "PC1": "2026-07-24",
     "VHM": "2026-09-29",
     "VND": "2026-09-28",
@@ -330,7 +330,7 @@
     "FRT": "2026-11-28",
     "DPM": "2026-09-24",
     "CTG": "2026-09-07",
-    "MBB": "2026-12-03",
+    "MBB": "2026-12-04",
     "VIB": "2026-10-28",
     "SSI": "2026-12-02",
     "VCI": "2026-11-21",
