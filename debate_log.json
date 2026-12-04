@@ -1,95 +1,5 @@
 [
   {
-    "ticker": "NVL",
-    "date": "2026-09-03",
-    "time": "2026-09-03T13:26:24.671427",
-    "market_data": {
-      "price": 13.1,
-      "rsi": 34.4,
-      "macd_bull": false,
-      "vol_ratio": 0.7,
-      "score": 3.0,
-      "ensemble_signal": "không rõ",
-      "weekly_trend": "uptrend",
-      "news_sentiment": 0.0,
-      "market_regime": "UNKNOWN",
-      "cash_available": 22606390.0
-    },
-    "bull_case": {
-      "stance": "BULL",
-      "confidence": 50,
-      "top_3_reasons": [
-        "Không đủ data"
-      ],
-      "summary": "Bull case không xác định"
-    },
-    "bear_case": {
-      "stance": "BEAR",
-      "confidence": 50,
-      "top_3_risks": [
-        "Không đủ data"
-      ],
-      "summary": "Bear case không xác định"
-    },
-    "final_decision": {
-      "action": "GIỮ",
-      "confidence": 30,
-      "position_size_pct": 0,
-      "agreed_with": "neither",
-      "key_reason": "Không đủ thông tin để quyết định"
-    },
-    "elapsed_sec": 1.0,
-    "outcome": "neutral",
-    "reflection": "",
-    "pnl_pct": -0.76,
-    "actual_price_3d": 13.0
-  },
-  {
-    "ticker": "GMD",
-    "date": "2026-09-08",
-    "time": "2026-09-08T13:28:05.859501",
-    "market_data": {
-      "price": 76.9,
-      "rsi": 40.2,
-      "macd_bull": false,
-      "vol_ratio": 0.13,
-      "score": 3.0,
-      "ensemble_signal": "không rõ",
-      "weekly_trend": "uptrend",
-      "news_sentiment": 0.0,
-      "market_regime": "UNKNOWN",
-      "cash_available": 59033825.0
-    },
-    "bull_case": {
-      "stance": "BULL",
-      "confidence": 50,
-      "top_3_reasons": [
-        "Không đủ data"
-      ],
-      "summary": "Bull case không xác định"
-    },
-    "bear_case": {
-      "stance": "BEAR",
-      "confidence": 50,
-      "top_3_risks": [
-        "Không đủ data"
-      ],
-      "summary": "Bear case không xác định"
-    },
-    "final_decision": {
-      "action": "GIỮ",
-      "confidence": 30,
-      "position_size_pct": 0,
-      "agreed_with": "neither",
-      "key_reason": "Không đủ thông tin để quyết định"
-    },
-    "elapsed_sec": 1.0,
-    "outcome": "neutral",
-    "reflection": "",
-    "pnl_pct": -2.99,
-    "actual_price_3d": 74.6
-  },
-  {
     "ticker": "DPM",
     "date": "2026-09-08",
     "time": "2026-09-08T13:28:17.567326",
@@ -5608,6 +5518,159 @@
       "key_reason": "Ensemble dự báo tăng mạnh nhưng Stage1 score chỉ 3/7 cho thấy tín hiệu chưa mạnh"
     },
     "elapsed_sec": 24.3,
+    "outcome": null,
+    "reflection": null
+  },
+  {
+    "ticker": "FRT",
+    "date": "2026-12-04",
+    "time": "2026-12-04T08:33:35.783571",
+    "market_data": {
+      "price": 150400.0,
+      "rsi": 54.6,
+      "macd_bull": true,
+      "vol_ratio": 1.17,
+      "score": 3.0,
+      "ensemble_signal": "không rõ",
+      "weekly_trend": "uptrend",
+      "news_sentiment": 0.0,
+      "market_regime": "UNKNOWN",
+      "cash_available": 100000000.0
+    },
+    "bull_case": {
+      "stance": "BULL",
+      "decision": "GIỮ",
+      "confidence": 60,
+      "reasons": [
+        "MACD bullish xác nhận xu hướng tăng ngắn hạn",
+        "Weekly trend đang trong uptrend hỗ trợ giá tăng",
+        "Volume 1.2x TB20 trên mức trung bình củng cố dòng tiền"
+      ],
+      "risks": [
+        "RSI 54.6 chưa mạnh, có thể giảm nếu áp lực bán xuất hiện",
+        "Stage1 score 3/7 cho thấy tín hiệu kỹ thuật chưa đầy đủ",
+        "Volume chỉ nhẹ trên mức trung bình, chưa đủ xác nhận mạnh"
+      ],
+      "top_3_reasons": [
+        "MACD bullish xác nhận xu hướng tăng ngắn hạn",
+        "Weekly trend đang trong uptrend hỗ trợ giá tăng",
+        "Volume 1.2x TB20 trên mức trung bình củng cố dòng tiền"
+      ],
+      "summary": "MACD bullish xác nhận xu hướng tăng ngắn hạn"
+    },
+    "bear_case": {
+      "stance": "BEAR",
+      "decision": "BÁN",
+      "confidence": 45,
+      "reasons": [
+        "Stage1 score chỉ 3/7 cho thấy tín hiệu yếu và chưa đủ sức hỗ trợ xu hướng tăng",
+        "Khối lượng giao dịch chỉ 1.2x TB20, chưa mạnh đủ để xác nhận tín hiệu MACD bullish",
+        "Regime thị trường UNKNOWN, làm tăng bất định và rủi ro giảm giá"
+      ],
+      "risks": [
+        "MACD bullish và weekly uptrend có thể kéo giá lên ngắn hạn",
+        "RSI 54.6 còn trung tính, chưa cho thấy áp lực bán mạnh"
+      ],
+      "top_3_risks": [
+        "Stage1 score chỉ 3/7 cho thấy tín hiệu yếu và chưa đủ sức hỗ trợ xu hướng tăng",
+        "Khối lượng giao dịch chỉ 1.2x TB20, chưa mạnh đủ để xác nhận tín hiệu MACD bullish",
+        "Regime thị trường UNKNOWN, làm tăng bất định và rủi ro giảm giá"
+      ],
+      "summary": "Stage1 score chỉ 3/7 cho thấy tín hiệu yếu và chưa đủ sức hỗ trợ xu hướng tăng"
+    },
+    "final_decision": {
+      "decision": "GIỮ",
+      "confidence": 58,
+      "reasons": [
+        "MACD bullish và weekly uptrend hỗ trợ xu hướng tăng ngắn hạn",
+        "Volume 1.2x TB20 chỉ nhẹ trên mức trung bình, chưa đủ xác nhận mạnh",
+        "Stage1 score 3/7 cho thấy tín hiệu kỹ thuật chưa đầy đủ"
+      ],
+      "risks": [
+        "RSI 54.6 trung tính, có thể giảm nếu áp lực bán xuất hiện",
+        "Regime thị trường UNKNOWN làm tăng bất định"
+      ],
+      "action": "GIỮ",
+      "agreed_with": "neither",
+      "key_reason": "MACD bullish và weekly uptrend hỗ trợ xu hướng tăng ngắn hạn"
+    },
+    "elapsed_sec": 3.5,
+    "outcome": null,
+    "reflection": null
+  },
+  {
+    "ticker": "DGC",
+    "date": "2026-12-04",
+    "time": "2026-12-04T08:33:41.264445",
+    "market_data": {
+      "price": 33800.0,
+      "rsi": 56.3,
+      "macd_bull": true,
+      "vol_ratio": 3.18,
+      "score": 3.0,
+      "ensemble_signal": "tăng mạnh",
+      "weekly_trend": "sideways",
+      "news_sentiment": 0.0,
+      "market_regime": "UNKNOWN",
+      "cash_available": 100000000.0
+    },
+    "bull_case": {
+      "stance": "BULL",
+      "decision": "MUA",
+      "confidence": 65,
+      "reasons": [
+        "Ensemble dự báo tăng mạnh, hỗ trợ quyết định mua",
+        "MACD bullish kết hợp khối lượng giao dịch 3.2x TB20 xác nhận sức mua mạnh",
+        "RSI 56.3 chưa vào vùng quá mua, cho phép xu hướng tăng tiếp tục"
+      ],
+      "risks": [
+        "Xu hướng tuần đang sideways có thể hạn chế đà tăng ngắn hạn",
+        "Stage1 score chỉ 3/7 cho thấy tín hiệu kỹ thuật chưa mạnh"
+      ],
+      "top_3_reasons": [
+        "Ensemble dự báo tăng mạnh, hỗ trợ quyết định mua",
+        "MACD bullish kết hợp khối lượng giao dịch 3.2x TB20 xác nhận sức mua mạnh",
+        "RSI 56.3 chưa vào vùng quá mua, cho phép xu hướng tăng tiếp tục"
+      ],
+      "summary": "Ensemble dự báo tăng mạnh, hỗ trợ quyết định mua"
+    },
+    "bear_case": {
+      "stance": "BEAR",
+      "decision": "BÁN",
+      "confidence": 60,
+      "reasons": [
+        "Stage1 score chỉ 3/7 cho thấy mô hình chưa đủ sức hỗ trợ tăng giá",
+        "Regime thị trường UNKNOWN khiến các tín hiệu bullish như MACD và volume cao trở nên không đáng tin cậy",
+        "Ensemble tăng mạnh nhưng không được xác nhận bởi xu hướng tuần sideways, tăng nguy cơ phản hồi ngắn hạn"
+      ],
+      "risks": [
+        "MACD bullish và volume 3.2x TB20 có thể kéo giá lên ngắn hạn",
+        "Ensemble tăng mạnh có thể phản ánh sức mua thực sự"
+      ],
+      "top_3_risks": [
+        "Stage1 score chỉ 3/7 cho thấy mô hình chưa đủ sức hỗ trợ tăng giá",
+        "Regime thị trường UNKNOWN khiến các tín hiệu bullish như MACD và volume cao trở nên không đáng tin cậy",
+        "Ensemble tăng mạnh nhưng không được xác nhận bởi xu hướng tuần sideways, tăng nguy cơ phản hồi ngắn hạn"
+      ],
+      "summary": "Stage1 score chỉ 3/7 cho thấy mô hình chưa đủ sức hỗ trợ tăng giá"
+    },
+    "final_decision": {
+      "decision": "GIỮ",
+      "confidence": 55,
+      "reasons": [
+        "Stage1 score chỉ 3/7 cho thấy tín hiệu kỹ thuật chưa mạnh",
+        "Weekly trend sideways và market regime UNKNOWN làm tăng sự không chắc chắn",
+        "Ensemble tăng mạnh nhưng không được xác nhận bởi xu hướng tuần"
+      ],
+      "risks": [
+        "MACD bullish và volume cao có thể kéo giá lên ngắn hạn gây mất cơ hội lợi nhuận",
+        "RSI ở mức 56.3 có thể lên vùng quá mua nếu xu hướng tăng mạnh tiếp tục"
+      ],
+      "action": "GIỮ",
+      "agreed_with": "neither",
+      "key_reason": "Stage1 score chỉ 3/7 cho thấy tín hiệu kỹ thuật chưa mạnh"
+    },
+    "elapsed_sec": 3.2,
     "outcome": null,
     "reflection": null
   }
