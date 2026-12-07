@@ -5327,8 +5327,10 @@
       "key_reason": "MACD bullish kết hợp khối lượng 1.6x TB20 xác nhận sức mua"
     },
     "elapsed_sec": 3.7,
-    "outcome": null,
-    "reflection": null
+    "outcome": "correct",
+    "reflection": "Khi MACD bullish, cần kết hợp RSI và khối lượng để xác nhận tín hiệu trước khi vào lệnh.",
+    "pnl_pct": 4.64,
+    "actual_price_3d": 158000.0
   },
   {
     "ticker": "SSI",
@@ -5402,8 +5404,10 @@
       "key_reason": "MACD đang ở xu hướng bearish cho thấy áp lực bán chi phối"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "correct",
+    "reflection": "Khi RSI quá bán, cần kiểm chứng xu hướng MACD trước khi quyết định bán để tránh nhầm lẫn tín hiệu.",
+    "pnl_pct": -1.85,
+    "actual_price_3d": 18600.0
   },
   {
     "ticker": "ACB",
@@ -5473,8 +5477,10 @@
       "key_reason": "Ensemble dự báo tăng mạnh nhưng Stage1 score chỉ 3/7 cho thấy tín hiệu chưa mạnh"
     },
     "elapsed_sec": 24.3,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Không nên dựa vào tín hiệu MACD duy nhất; cần xem xét đồng thời các chỉ báo khác và mức độ mạnh yếu của tín hiệu mua để quyết định vị thế.",
+    "pnl_pct": -1.23,
+    "actual_price_3d": 20100.0
   },
   {
     "ticker": "FRT",
@@ -5550,8 +5556,10 @@
       "key_reason": "MACD bullish và weekly uptrend hỗ trợ xu hướng tăng ngắn hạn"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Cần kết hợp nhiều chỉ báo để xác nhận xu hướng, tránh chỉ dựa vào MACD khi tín hiệu Stage1 yếu.",
+    "pnl_pct": 4.64,
+    "actual_price_3d": 158000.0
   },
   {
     "ticker": "DGC",
@@ -5626,8 +5634,10 @@
       "key_reason": "Stage1 score chỉ 3/7 cho thấy tín hiệu kỹ thuật chưa mạnh"
     },
     "elapsed_sec": 3.2,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi mô hình chưa đủ điểm hỗ trợ, cần cân nhắc thêm dữ liệu hoặc phương pháp khác trước khi quyết định mua.",
+    "pnl_pct": 0.0,
+    "actual_price_3d": 33800.0
   },
   {
     "ticker": "FRT",
@@ -5702,7 +5712,9 @@
       "key_reason": "Ensemble dự báo tăng mạnh cùng weekly uptrend"
     },
     "elapsed_sec": 3.6,
-    "outcome": null,
-    "reflection": null
+    "outcome": "correct",
+    "reflection": "Khi RSI gần mức quá mua, cần cân nhắc giảm vị thế ngay cả khi xu hướng chung vẫn tích cực.",
+    "pnl_pct": 4.64,
+    "actual_price_3d": 158000.0
   }
 ]
