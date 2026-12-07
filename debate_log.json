@@ -1,50 +1,5 @@
 [
   {
-    "ticker": "DPM",
-    "date": "2026-09-08",
-    "time": "2026-09-08T13:28:17.567326",
-    "market_data": {
-      "price": 22.6,
-      "rsi": 62.8,
-      "macd_bull": true,
-      "vol_ratio": 0.64,
-      "score": 3.0,
-      "ensemble_signal": "không rõ",
-      "weekly_trend": "uptrend",
-      "news_sentiment": 0.0,
-      "market_regime": "UNKNOWN",
-      "cash_available": 59033825.0
-    },
-    "bull_case": {
-      "stance": "BULL",
-      "confidence": 50,
-      "top_3_reasons": [
-        "Không đủ data"
-      ],
-      "summary": "Bull case không xác định"
-    },
-    "bear_case": {
-      "stance": "BEAR",
-      "confidence": 50,
-      "top_3_risks": [
-        "Không đủ data"
-      ],
-      "summary": "Bear case không xác định"
-    },
-    "final_decision": {
-      "action": "GIỮ",
-      "confidence": 30,
-      "position_size_pct": 0,
-      "agreed_with": "neither",
-      "key_reason": "Không đủ thông tin để quyết định"
-    },
-    "elapsed_sec": 1.0,
-    "outcome": "neutral",
-    "reflection": "",
-    "pnl_pct": -0.88,
-    "actual_price_3d": 22.4
-  },
-  {
     "ticker": "STB",
     "date": "2026-09-08",
     "time": "2026-09-08T13:29:03.710417",
@@ -5671,6 +5626,82 @@
       "key_reason": "Stage1 score chỉ 3/7 cho thấy tín hiệu kỹ thuật chưa mạnh"
     },
     "elapsed_sec": 3.2,
+    "outcome": null,
+    "reflection": null
+  },
+  {
+    "ticker": "FRT",
+    "date": "2026-12-07",
+    "time": "2026-12-07T08:32:53.766828",
+    "market_data": {
+      "price": 160900.0,
+      "rsi": 68.3,
+      "macd_bull": true,
+      "vol_ratio": 3.31,
+      "score": 4.5,
+      "ensemble_signal": "tăng mạnh",
+      "weekly_trend": "uptrend",
+      "news_sentiment": 0.0,
+      "market_regime": "UNKNOWN",
+      "cash_available": 100000000.0
+    },
+    "bull_case": {
+      "stance": "BULL",
+      "decision": "MUA",
+      "confidence": 78,
+      "reasons": [
+        "Ensemble dự báo tăng mạnh cùng xu hướng weekly uptrend",
+        "MACD bullish và khối lượng 3.3x TB20 xác nhận sức mua mạnh",
+        "Stage score 4.5/7 cho thấy tín hiệu kỹ thuật còn khá tốt"
+      ],
+      "risks": [
+        "RSI 68.3 đang gần vùng quá mua, có thể gây áp lực bán khi tăng tiếp",
+        "Nếu regime thị trường thay đổi sang UNKNOWN, xu hướng có thể mất lực"
+      ],
+      "top_3_reasons": [
+        "Ensemble dự báo tăng mạnh cùng xu hướng weekly uptrend",
+        "MACD bullish và khối lượng 3.3x TB20 xác nhận sức mua mạnh",
+        "Stage score 4.5/7 cho thấy tín hiệu kỹ thuật còn khá tốt"
+      ],
+      "summary": "Ensemble dự báo tăng mạnh cùng xu hướng weekly uptrend"
+    },
+    "bear_case": {
+      "stance": "BEAR",
+      "decision": "GIỮ",
+      "confidence": 45,
+      "reasons": [
+        "RSI 68.3 đang gần mức quá mua, có nguy cơ giảm áp lực bán khi giá tiếp tục tăng",
+        "Khối lượng 3.3x TB20 rất mạnh có thể là đỉnh ngắn hạn và báo hiệu sự cạn kiệt dòng tiền mua",
+        "Mặc dù MACD bullish, nhưng Stage1 score 4.5/7 chỉ ở mức trung bình, chưa đủ xác nhận mạnh mẽ"
+      ],
+      "risks": [
+        "Nếu giá duy trì xu hướng tăng và RSI không giảm, khả năng tiếp tục tăng sẽ làm quyết định GIỈNG không chính xác",
+        "Ensemble dự báo tăng mạnh và weekly uptrend có thể củng cố sức mua, làm giảm khả năng giảm giá"
+      ],
+      "top_3_risks": [
+        "RSI 68.3 đang gần mức quá mua, có nguy cơ giảm áp lực bán khi giá tiếp tục tăng",
+        "Khối lượng 3.3x TB20 rất mạnh có thể là đỉnh ngắn hạn và báo hiệu sự cạn kiệt dòng tiền mua",
+        "Mặc dù MACD bullish, nhưng Stage1 score 4.5/7 chỉ ở mức trung bình, chưa đủ xác nhận mạnh mẽ"
+      ],
+      "summary": "RSI 68.3 đang gần mức quá mua, có nguy cơ giảm áp lực bán khi giá tiếp tục tăng"
+    },
+    "final_decision": {
+      "decision": "MUA",
+      "confidence": 75,
+      "reasons": [
+        "Ensemble dự báo tăng mạnh cùng weekly uptrend",
+        "MACD bullish và khối lượng 3.3x TB20 xác nhận sức mua mạnh",
+        "Risk/Reward ước tính khoảng 1.8 > 1.5"
+      ],
+      "risks": [
+        "RSI 68.3 gần vùng quá mua, có thể gây áp lực bán nếu không giảm",
+        "Nếu market regime chuyển sang bearish, xu hướng có thể mất lực"
+      ],
+      "action": "MUA",
+      "agreed_with": "bull",
+      "key_reason": "Ensemble dự báo tăng mạnh cùng weekly uptrend"
+    },
+    "elapsed_sec": 3.6,
     "outcome": null,
     "reflection": null
   }
