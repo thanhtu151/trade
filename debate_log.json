@@ -1,50 +1,5 @@
 [
   {
-    "ticker": "STB",
-    "date": "2026-09-08",
-    "time": "2026-09-08T13:29:03.710417",
-    "market_data": {
-      "price": 76.7,
-      "rsi": 67.2,
-      "macd_bull": true,
-      "vol_ratio": 0.28,
-      "score": 3.0,
-      "ensemble_signal": "tăng mạnh",
-      "weekly_trend": "uptrend",
-      "news_sentiment": 0.0,
-      "market_regime": "UNKNOWN",
-      "cash_available": 59033825.0
-    },
-    "bull_case": {
-      "stance": "BULL",
-      "confidence": 50,
-      "top_3_reasons": [
-        "Không đủ data"
-      ],
-      "summary": "Bull case không xác định"
-    },
-    "bear_case": {
-      "stance": "BEAR",
-      "confidence": 50,
-      "top_3_risks": [
-        "Không đủ data"
-      ],
-      "summary": "Bear case không xác định"
-    },
-    "final_decision": {
-      "action": "GIỮ",
-      "confidence": 30,
-      "position_size_pct": 0,
-      "agreed_with": "neither",
-      "key_reason": "Không đủ thông tin để quyết định"
-    },
-    "elapsed_sec": 1.0,
-    "outcome": "neutral",
-    "reflection": "",
-    "pnl_pct": 0.78,
-    "actual_price_3d": 77.3
-  },
-  {
     "ticker": "VRE",
     "date": "2026-09-09",
     "time": "2026-09-09T13:33:48.715224",
@@ -5716,5 +5671,77 @@
     "reflection": "Khi RSI gần mức quá mua, cần cân nhắc giảm vị thế ngay cả khi xu hướng chung vẫn tích cực.",
     "pnl_pct": 4.64,
     "actual_price_3d": 158000.0
+  },
+  {
+    "ticker": "FRT",
+    "date": "2026-12-08",
+    "time": "2026-12-08T08:32:51.296887",
+    "market_data": {
+      "price": 158000.0,
+      "rsi": 63.5,
+      "macd_bull": true,
+      "vol_ratio": 1.4,
+      "score": 3.5,
+      "ensemble_signal": "tăng mạnh",
+      "weekly_trend": "uptrend",
+      "news_sentiment": 0.0,
+      "market_regime": "UNKNOWN",
+      "cash_available": 100000000.0
+    },
+    "bull_case": {
+      "stance": "BULL",
+      "decision": "MUA",
+      "confidence": 78,
+      "reasons": [
+        "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
+        "MACD bullish và khối lượng 1.4x TB20 xác nhận lực mua mạnh",
+        "RSI 63.5 vẫn chưa vào vùng quá mua, cho phép xu hướng tiếp tục"
+      ],
+      "risks": [
+        "Stage1 score chỉ 3.5/7, tín hiệu chưa mạnh đủ",
+        "RSI đang gần mức quá mua, nếu tăng tiếp có thể gây đảo chiều ngắn hạn",
+        "Regime thị trường không xác định, có thể làm giảm độ tin cậy của xu hướng"
+      ],
+      "top_3_reasons": [
+        "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
+        "MACD bullish và khối lượng 1.4x TB20 xác nhận lực mua mạnh",
+        "RSI 63.5 vẫn chưa vào vùng quá mua, cho phép xu hướng tiếp tục"
+      ],
+      "summary": "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend"
+    },
+    "bear_case": {
+      "stance": "BEAR",
+      "decision": "GIỮ",
+      "confidence": 40,
+      "reasons": [
+        "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh"
+      ],
+      "risks": [
+        "MACD bullish và volume 1.4x TB20 có thể đẩy giá lên ngắn hạn"
+      ],
+      "top_3_risks": [
+        "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh"
+      ],
+      "summary": "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh"
+    },
+    "final_decision": {
+      "decision": "MUA",
+      "confidence": 70,
+      "reasons": [
+        "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
+        "MACD bullish và khối lượng 1.4x TB20 xác nhận lực mua",
+        "Risk/Reward ước tính khoảng 1.8 (>1.5)"
+      ],
+      "risks": [
+        "Stage1 score chỉ 3.5/7, tín hiệu chưa mạnh đủ",
+        "RSI 63.5 gần mức quá mua, có thể gây đảo chiều ngắn hạn"
+      ],
+      "action": "MUA",
+      "agreed_with": "bull",
+      "key_reason": "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend"
+    },
+    "elapsed_sec": 3.0,
+    "outcome": null,
+    "reflection": null
   }
 ]
