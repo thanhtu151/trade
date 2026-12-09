@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "method": "two_stage",
   "prediction_horizon_days": 3,
   "prediction_horizon_sessions": 6,
@@ -9,28 +9,29 @@
   "stage2_results": [
     {
       "ticker": "VCI",
-      "score": 2.5,
-      "weighted_score": 3.75,
+      "score": 3.0,
+      "weighted_score": 4.5,
       "weight": 1.5,
-      "rsi": 32.2,
+      "rsi": 23.3,
       "macd_bull": false,
       "sma_bull": false,
-      "vol_ratio": 0.54,
-      "atr_pct": 2.79,
-      "bb_pos": 0.2,
+      "vol_ratio": 2.04,
+      "atr_pct": 3.14,
+      "bb_pos": -0.02,
       "weekly_trend": 0,
-      "weekly_rsi": 31.7,
+      "weekly_rsi": 25.4,
       "news_sentiment": 0.0,
       "signals": {
         "rsi": "oversold",
+        "volume": "above_avg",
         "bb": "oversold"
       },
-      "price": 18200.0,
+      "price": 17400.0,
       "ensemble": {
         "reliable": true,
         "direction": 1,
-        "probability": 0.661,
-        "confidence": 32.1,
+        "probability": 0.645,
+        "confidence": 29.0,
         "signal": "tăng mạnh",
         "high_confidence": true,
         "votes": {
@@ -45,27 +46,73 @@
         "consensus": true,
         "sentiment_score": 0.0
       },
-      "llm": null,
-      "debate": false,
-      "bull_case": null,
-      "bear_case": null,
-      "final_score": 5.25,
+      "llm": {
+        "action": "GIỮ",
+        "confidence": 30,
+        "target": null,
+        "stoploss": null,
+        "reason": "Không đủ thông tin để quyết định",
+        "risk_reward": null,
+        "bull_summary": "RSI 23.3 cho thấy mức quá bán, tiềm năng đảo chiều lên",
+        "bear_summary": "MACD đang ở trạng thái bearish cho thấy xu hướng giảm ngắn hạn",
+        "agreed_with": "neither",
+        "llm_unavailable": true
+      },
+      "debate": true,
+      "bull_case": {
+        "stance": "BULL",
+        "decision": "MUA",
+        "confidence": 60,
+        "reasons": [
+          "RSI 23.3 cho thấy mức quá bán, tiềm năng đảo chiều lên"
+        ],
+        "risks": [
+          "MACD đang bearish có thể kéo giá xuống ngắn hạn",
+          "Stage1 score chỉ 3/7 cho thấy tín hiệu yếu"
+        ],
+        "top_3_reasons": [
+          "RSI 23.3 cho thấy mức quá bán, tiềm năng đảo chiều lên"
+        ],
+        "summary": "RSI 23.3 cho thấy mức quá bán, tiềm năng đảo chiều lên"
+      },
+      "bear_case": {
+        "stance": "BEAR",
+        "decision": "BÁN",
+        "confidence": 60,
+        "reasons": [
+          "MACD đang ở trạng thái bearish cho thấy xu hướng giảm ngắn hạn",
+          "Stage1 score chỉ 3/7 phản ánh sức mạnh kỹ thuật yếu và không hỗ trợ tăng giá",
+          "Lịch sử gần đây có hai quyết định mua sai, cho thấy mô hình hiện tại chưa đáng tin cậy"
+        ],
+        "risks": [
+          "Ensemble dự báo tăng mạnh có thể kéo giá lên ngắn hạn",
+          "RSI 23.3 quá thấp, có khả năng phản hồi nhanh và tạo đà tăng",
+          "Khối lượng giao dịch cao (2.0x TB20) có thể hỗ trợ một đợt mua vào bất ngờ"
+        ],
+        "top_3_risks": [
+          "MACD đang ở trạng thái bearish cho thấy xu hướng giảm ngắn hạn",
+          "Stage1 score chỉ 3/7 phản ánh sức mạnh kỹ thuật yếu và không hỗ trợ tăng giá",
+          "Lịch sử gần đây có hai quyết định mua sai, cho thấy mô hình hiện tại chưa đáng tin cậy"
+        ],
+        "summary": "MACD đang ở trạng thái bearish cho thấy xu hướng giảm ngắn hạn"
+      },
+      "final_score": 6.0,
       "tradeable": false,
-      "llm_unavailable": false
+      "llm_unavailable": true
     },
     {
       "ticker": "FRT",
       "score": 3.5,
       "weighted_score": 1.75,
       "weight": 0.5,
-      "rsi": 63.5,
+      "rsi": 57.8,
       "macd_bull": true,
       "sma_bull": true,
-      "vol_ratio": 1.4,
-      "atr_pct": 3.35,
-      "bb_pos": 1.01,
+      "vol_ratio": 1.46,
+      "atr_pct": 3.81,
+      "bb_pos": 0.72,
       "weekly_trend": 1,
-      "weekly_rsi": 65.4,
+      "weekly_rsi": 60.4,
       "news_sentiment": 0.0,
       "signals": {
         "macd": "bullish",
@@ -74,12 +121,12 @@
         "momentum": "positive",
         "weekly": "uptrend"
       },
-      "price": 158000.0,
+      "price": 153000.0,
       "ensemble": {
         "reliable": true,
         "direction": 1,
-        "probability": 0.705,
-        "confidence": 41.0,
+        "probability": 0.641,
+        "confidence": 28.1,
         "signal": "tăng mạnh",
         "high_confidence": true,
         "votes": {
@@ -96,13 +143,13 @@
       },
       "llm": {
         "action": "MUA",
-        "confidence": 70,
+        "confidence": 68,
         "target": null,
         "stoploss": null,
-        "reason": "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
+        "reason": "Ensemble dự báo tăng mạnh và weekly trend uptrend xác nhận xu hướng tăng",
         "risk_reward": null,
-        "bull_summary": "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
-        "bear_summary": "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh",
+        "bull_summary": "Ensemble dự báo tăng mạnh cùng với weekly uptrend",
+        "bear_summary": "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa đủ mạnh để xác nhận xu hướng tăng",
         "agreed_with": "bull",
         "llm_unavailable": false
       },
@@ -110,69 +157,73 @@
       "bull_case": {
         "stance": "BULL",
         "decision": "MUA",
-        "confidence": 78,
+        "confidence": 70,
         "reasons": [
-          "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
-          "MACD bullish và khối lượng 1.4x TB20 xác nhận lực mua mạnh",
-          "RSI 63.5 vẫn chưa vào vùng quá mua, cho phép xu hướng tiếp tục"
+          "Ensemble dự báo tăng mạnh cùng với weekly uptrend",
+          "MACD bullish và khối lượng 1.5x TB20 xác nhận áp lực mua",
+          "RSI 57.8 chưa đạt mức quá mua, cho phép tiềm năng tăng tiếp"
         ],
         "risks": [
-          "Stage1 score chỉ 3.5/7, tín hiệu chưa mạnh đủ",
-          "RSI đang gần mức quá mua, nếu tăng tiếp có thể gây đảo chiều ngắn hạn",
-          "Regime thị trường không xác định, có thể làm giảm độ tin cậy của xu hướng"
+          "Stage1 score chỉ 3.5/7, tín hiệu yếu có thể dẫn tới dao động ngắn hạn",
+          "Nếu khối lượng giảm mạnh, xu hướng bullish có thể mất lực"
         ],
         "top_3_reasons": [
-          "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend",
-          "MACD bullish và khối lượng 1.4x TB20 xác nhận lực mua mạnh",
-          "RSI 63.5 vẫn chưa vào vùng quá mua, cho phép xu hướng tiếp tục"
+          "Ensemble dự báo tăng mạnh cùng với weekly uptrend",
+          "MACD bullish và khối lượng 1.5x TB20 xác nhận áp lực mua",
+          "RSI 57.8 chưa đạt mức quá mua, cho phép tiềm năng tăng tiếp"
         ],
-        "summary": "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend"
+        "summary": "Ensemble dự báo tăng mạnh cùng với weekly uptrend"
       },
       "bear_case": {
         "stance": "BEAR",
-        "decision": "GIỮ",
-        "confidence": 40,
+        "decision": "BÁN",
+        "confidence": 60,
         "reasons": [
-          "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh"
+          "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa đủ mạnh để xác nhận xu hướng tăng",
+          "MACD bullish có thể là tín hiệu giả khi thị trường ở chế độ UNKNOWN và không có xác nhận mạnh từ các chỉ báo khác",
+          "Volume 1.5x TB20 cao nhưng có thể là dấu hiệu giao dịch quá nhiệt, dễ bị đảo chiều"
         ],
         "risks": [
-          "MACD bullish và volume 1.4x TB20 có thể đẩy giá lên ngắn hạn"
+          "RSI 57.8 chưa vào vùng quá bán, nên không có áp lực giảm giá rõ ràng",
+          "Ensemble dự báo tăng mạnh và xu hướng tuần đang lên, có thể duy trì đà tăng",
+          "Gần đây các quyết định mua đã đúng, cho thấy xu hướng tích cực vẫn còn tiềm năng"
         ],
         "top_3_risks": [
-          "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh"
+          "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa đủ mạnh để xác nhận xu hướng tăng",
+          "MACD bullish có thể là tín hiệu giả khi thị trường ở chế độ UNKNOWN và không có xác nhận mạnh từ các chỉ báo khác",
+          "Volume 1.5x TB20 cao nhưng có thể là dấu hiệu giao dịch quá nhiệt, dễ bị đảo chiều"
         ],
-        "summary": "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa mạnh"
+        "summary": "Stage1 score chỉ 3.5/7 cho thấy tín hiệu chưa đủ mạnh để xác nhận xu hướng tăng"
       },
-      "final_score": 4.65,
+      "final_score": 4.61,
       "tradeable": false,
       "llm_unavailable": false
     },
     {
-      "ticker": "DGC",
-      "score": 2.5,
-      "weighted_score": 1.75,
-      "weight": 0.7,
-      "rsi": 56.1,
-      "macd_bull": true,
+      "ticker": "VIB",
+      "score": 1.0,
+      "weighted_score": 1.5,
+      "weight": 1.5,
+      "rsi": 25.0,
+      "macd_bull": false,
       "sma_bull": false,
-      "vol_ratio": 1.44,
-      "atr_pct": 2.67,
-      "bb_pos": 0.87,
-      "weekly_trend": 1,
-      "weekly_rsi": 52.1,
+      "vol_ratio": 0.6,
+      "atr_pct": 1.88,
+      "bb_pos": 0.18,
+      "weekly_trend": -1,
+      "weekly_rsi": 26.7,
       "news_sentiment": 0.0,
       "signals": {
-        "macd": "bullish",
-        "volume": "above_avg",
-        "momentum": "positive",
-        "weekly": "uptrend"
+        "rsi": "oversold",
+        "bb": "oversold",
+        "weekly": "downtrend"
       },
-      "price": 33800.0,
+      "price": 12950.0,
       "ensemble": {
         "reliable": true,
         "direction": 1,
-        "probability": 0.667,
-        "confidence": 33.5,
+        "probability": 0.703,
+        "confidence": 40.5,
         "signal": "tăng mạnh",
         "high_confidence": true,
         "votes": {
@@ -191,7 +242,102 @@
       "debate": false,
       "bull_case": null,
       "bear_case": null,
-      "final_score": 3.25,
+      "final_score": 3.0,
+      "tradeable": false,
+      "llm_unavailable": false
+    },
+    {
+      "ticker": "DGC",
+      "score": 2.0,
+      "weighted_score": 1.4,
+      "weight": 0.7,
+      "rsi": 53.9,
+      "macd_bull": true,
+      "sma_bull": false,
+      "vol_ratio": 1.42,
+      "atr_pct": 2.81,
+      "bb_pos": 0.71,
+      "weekly_trend": 0,
+      "weekly_rsi": 50.2,
+      "news_sentiment": 0.0,
+      "signals": {
+        "macd": "bullish",
+        "volume": "above_avg",
+        "momentum": "positive"
+      },
+      "price": 33050.0,
+      "ensemble": {
+        "reliable": true,
+        "direction": 1,
+        "probability": 0.695,
+        "confidence": 39.1,
+        "signal": "tăng mạnh",
+        "high_confidence": true,
+        "votes": {
+          "xgb": 1,
+          "lgbm": 1,
+          "rf": 1,
+          "lstm": 1
+        },
+        "bullish_votes": 4,
+        "bearish_votes": 0,
+        "total_models": 4,
+        "consensus": true,
+        "sentiment_score": 0.0
+      },
+      "llm": null,
+      "debate": false,
+      "bull_case": null,
+      "bear_case": null,
+      "final_score": 2.9,
+      "tradeable": false,
+      "llm_unavailable": false
+    },
+    {
+      "ticker": "SSI",
+      "score": 1.5,
+      "weighted_score": 2.25,
+      "weight": 1.5,
+      "rsi": 24.3,
+      "macd_bull": false,
+      "sma_bull": false,
+      "vol_ratio": 1.52,
+      "atr_pct": 2.39,
+      "bb_pos": 0.0,
+      "weekly_trend": -1,
+      "weekly_rsi": 28.8,
+      "news_sentiment": 0.0,
+      "signals": {
+        "rsi": "oversold",
+        "volume": "above_avg",
+        "bb": "oversold",
+        "weekly": "downtrend"
+      },
+      "price": 18050.0,
+      "ensemble": {
+        "reliable": true,
+        "direction": 0,
+        "probability": 0.43,
+        "confidence": 13.9,
+        "signal": "không rõ",
+        "high_confidence": false,
+        "votes": {
+          "xgb": -1,
+          "lgbm": -1,
+          "rf": -1,
+          "lstm": 1
+        },
+        "bullish_votes": 1,
+        "bearish_votes": 3,
+        "total_models": 4,
+        "consensus": false,
+        "sentiment_score": 0.0
+      },
+      "llm": null,
+      "debate": false,
+      "bull_case": null,
+      "bear_case": null,
+      "final_score": 2.25,
       "tradeable": false,
       "llm_unavailable": false
     },
@@ -203,11 +349,11 @@
       "rsi": 44.3,
       "macd_bull": true,
       "sma_bull": false,
-      "vol_ratio": 0.76,
-      "atr_pct": 1.88,
-      "bb_pos": 0.51,
+      "vol_ratio": 0.8,
+      "atr_pct": 1.93,
+      "bb_pos": 0.46,
       "weekly_trend": -1,
-      "weekly_rsi": 44.4,
+      "weekly_rsi": 45.6,
       "news_sentiment": 0.0,
       "signals": {
         "rsi": "low",
@@ -215,12 +361,12 @@
         "momentum": "positive",
         "weekly": "downtrend"
       },
-      "price": 20100.0,
+      "price": 20000.0,
       "ensemble": {
         "reliable": true,
         "direction": 1,
-        "probability": 0.689,
-        "confidence": 37.8,
+        "probability": 0.76,
+        "confidence": 52.0,
         "signal": "tăng mạnh",
         "high_confidence": true,
         "votes": {
@@ -244,65 +390,18 @@
       "llm_unavailable": false
     },
     {
-      "ticker": "SSI",
-      "score": 1.0,
-      "weighted_score": 1.5,
-      "weight": 1.5,
-      "rsi": 28.8,
-      "macd_bull": false,
-      "sma_bull": false,
-      "vol_ratio": 0.72,
-      "atr_pct": 2.23,
-      "bb_pos": 0.12,
-      "weekly_trend": -1,
-      "weekly_rsi": 32.0,
-      "news_sentiment": 0.0,
-      "signals": {
-        "rsi": "oversold",
-        "bb": "oversold",
-        "weekly": "downtrend"
-      },
-      "price": 18600.0,
-      "ensemble": {
-        "reliable": true,
-        "direction": 0,
-        "probability": 0.54,
-        "confidence": 8.0,
-        "signal": "không rõ",
-        "high_confidence": false,
-        "votes": {
-          "xgb": 1,
-          "lgbm": 1,
-          "rf": -1,
-          "lstm": 1
-        },
-        "bullish_votes": 3,
-        "bearish_votes": 1,
-        "total_models": 4,
-        "consensus": false,
-        "sentiment_score": 0.0
-      },
-      "llm": null,
-      "debate": false,
-      "bull_case": null,
-      "bear_case": null,
-      "final_score": 1.5,
-      "tradeable": false,
-      "llm_unavailable": false
-    },
-    {
       "ticker": "MBB",
       "score": 0.0,
       "weighted_score": 0.0,
       "weight": 0.5,
-      "rsi": 40.4,
+      "rsi": 41.1,
       "macd_bull": true,
       "sma_bull": false,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.73,
       "atr_pct": 2.09,
-      "bb_pos": 0.39,
+      "bb_pos": 0.41,
       "weekly_trend": -1,
-      "weekly_rsi": 35.6,
+      "weekly_rsi": 38.2,
       "news_sentiment": 0.0,
       "signals": {
         "rsi": "low",
@@ -313,54 +412,8 @@
       "ensemble": {
         "reliable": true,
         "direction": 1,
-        "probability": 0.795,
-        "confidence": 59.0,
-        "signal": "tăng mạnh",
-        "high_confidence": true,
-        "votes": {
-          "xgb": 1,
-          "lgbm": 1,
-          "rf": 1,
-          "lstm": 1
-        },
-        "bullish_votes": 4,
-        "bearish_votes": 0,
-        "total_models": 4,
-        "consensus": true,
-        "sentiment_score": 0.0
-      },
-      "llm": null,
-      "debate": false,
-      "bull_case": null,
-      "bear_case": null,
-      "final_score": 1.5,
-      "tradeable": false,
-      "llm_unavailable": false
-    },
-    {
-      "ticker": "VIB",
-      "score": 0.0,
-      "weighted_score": 0.0,
-      "weight": 1.5,
-      "rsi": 25.8,
-      "macd_bull": false,
-      "sma_bull": false,
-      "vol_ratio": 1.08,
-      "atr_pct": 1.89,
-      "bb_pos": 0.21,
-      "weekly_trend": -1,
-      "weekly_rsi": 26.7,
-      "news_sentiment": 0.0,
-      "signals": {
-        "rsi": "oversold",
-        "weekly": "downtrend"
-      },
-      "price": 13050.0,
-      "ensemble": {
-        "reliable": true,
-        "direction": 1,
-        "probability": 0.718,
-        "confidence": 43.6,
+        "probability": 0.763,
+        "confidence": 52.6,
         "signal": "tăng mạnh",
         "high_confidence": true,
         "votes": {
@@ -388,26 +441,26 @@
       "score": 2.0,
       "weighted_score": 1.0,
       "weight": 0.5,
-      "rsi": 39.6,
+      "rsi": 40.7,
       "macd_bull": false,
       "sma_bull": true,
-      "vol_ratio": 0.93,
-      "atr_pct": 3.17,
-      "bb_pos": 0.38,
-      "weekly_trend": 0,
-      "weekly_rsi": 49.7,
+      "vol_ratio": 0.89,
+      "atr_pct": 3.14,
+      "bb_pos": 0.42,
+      "weekly_trend": 1,
+      "weekly_rsi": 52.9,
       "news_sentiment": 0.0,
       "signals": {
         "rsi": "low",
         "sma": "golden_cross",
-        "momentum": "positive"
+        "weekly": "uptrend"
       },
-      "price": 237500.0,
+      "price": 238500.0,
       "ensemble": {
         "reliable": true,
         "direction": 0,
-        "probability": 0.55,
-        "confidence": 10.0,
+        "probability": 0.556,
+        "confidence": 11.1,
         "signal": "không rõ",
         "high_confidence": false,
         "votes": {
@@ -434,5 +487,7 @@
   "tradeable": [],
   "tradeable_tickers": [],
   "eligible_tickers": [],
-  "llm_unavailable": []
+  "llm_unavailable": [
+    "VCI"
+  ]
 }
