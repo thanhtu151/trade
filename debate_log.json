@@ -5471,8 +5471,10 @@
       "key_reason": "Ensemble dự đoán tăng mạnh kết hợp với weekly uptrend"
     },
     "elapsed_sec": 3.0,
-    "outcome": null,
-    "reflection": null
+    "outcome": "incorrect",
+    "reflection": "Cần kết hợp thêm các chỉ báo xu hướng dài hạn để xác nhận tín hiệu trước khi vào lệnh.",
+    "pnl_pct": -2.41,
+    "actual_price_3d": 154200.0
   },
   {
     "ticker": "VCI",
@@ -5613,8 +5615,10 @@
       "key_reason": "Ensemble dự báo tăng mạnh và weekly trend uptrend xác nhận xu hướng tăng"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "incorrect",
+    "reflection": "Cần xác nhận tín hiệu mạnh hơn và không chỉ dựa vào dự báo chung trước khi vào lệnh.",
+    "pnl_pct": -2.41,
+    "actual_price_3d": 154200.0
   },
   {
     "ticker": "FRT",
@@ -5685,8 +5689,10 @@
       "key_reason": "Ensemble dự báo tăng mạnh và weekly uptrend hỗ trợ xu hướng tăng"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "incorrect",
+    "reflection": "Khi tín hiệu kỹ thuật yếu, nên chờ xác nhận mạnh hơn trước khi vào lệnh.",
+    "pnl_pct": -2.41,
+    "actual_price_3d": 154200.0
   },
   {
     "ticker": "DGC",
@@ -5904,7 +5910,9 @@
       "key_reason": "Ensemble dự báo tăng mạnh hỗ trợ xu hướng tăng"
     },
     "elapsed_sec": 24.3,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Giữ vị thế neutral khi xu hướng chưa được khẳng định giúp hạn chế thua lỗ và cần chờ tín hiệu volume mạnh hơn trước khi vào lệnh.",
+    "pnl_pct": -2.41,
+    "actual_price_3d": 154200.0
   }
 ]
