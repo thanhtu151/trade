@@ -778,5 +778,15 @@
     "equity": 100000000.0,
     "positions": [],
     "n_positions": 0
+  },
+  {
+    "date": "2026-12-11",
+    "time": "2026-12-11T07:58:05.345841+07:00",
+    "ledger_epoch": 2,
+    "cash": 100000000.0,
+    "market_value": 0,
+    "equity": 100000000.0,
+    "positions": [],
+    "n_positions": 0
   }
 ]
