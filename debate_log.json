@@ -5538,8 +5538,10 @@
       "llm_unavailable": true
     },
     "elapsed_sec": 3.3,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi tín hiệu kỹ thuật mâu thuẫn, nên chờ xác nhận thêm từ các chỉ báo khác trước khi giữ vị thế.",
+    "pnl_pct": 0.57,
+    "actual_price_3d": 17500.0
   },
   {
     "ticker": "FRT",
