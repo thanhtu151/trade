@@ -430,5 +430,14 @@
     "pnl": 0.0,
     "pnl_pct": 0.0,
     "positions": []
+  },
+  {
+    "time": "2026-12-14 15:06:39",
+    "label": "eod",
+    "cash": 100000000.0,
+    "equity": 100000000.0,
+    "pnl": 0.0,
+    "pnl_pct": 0.0,
+    "positions": []
   }
 ]
