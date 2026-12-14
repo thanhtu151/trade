@@ -5674,8 +5674,10 @@
       "key_reason": "RSI 66.5 gần mức quá mua, tăng rủi ro giảm giá nếu không có hỗ trợ thêm"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi xu hướng được xác nhận nhưng chỉ báo RSI gần quá mua, nên chờ xác nhận hỗ trợ thêm trước khi giữ vị thế.",
+    "pnl_pct": -2.18,
+    "actual_price_3d": 33650.0
   },
   {
     "ticker": "VIC",
@@ -5747,8 +5749,10 @@
       "key_reason": "MACD bullish nhưng Stage1 score chỉ 3/7 cho thấy tín hiệu yếu"
     },
     "elapsed_sec": 3.3,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi tín hiệu yếu và PnL âm, nên chờ xác nhận xu hướng mạnh hơn trước khi duy trì vị thế.",
+    "pnl_pct": -1.01,
+    "actual_price_3d": 245000.0
   },
   {
     "ticker": "FRT",
@@ -5901,8 +5905,10 @@
       "key_reason": "MACD bullish but Stage1 score low (3/7) indicating weak upward signal"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi tín hiệu yếu và MACD không đủ mạnh, nên tránh giữ vị thế và chờ xác nhận rõ ràng hơn.",
+    "pnl_pct": -1.01,
+    "actual_price_3d": 245000.0
   },
   {
     "ticker": "FRT",

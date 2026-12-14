@@ -1,10 +1,10 @@
 {
   "last_trained": {
-    "MBB": "2026-12-12",
-    "ACB": "2026-12-12",
+    "MBB": "2026-12-14",
+    "ACB": "2026-12-14",
     "VCB": "2026-09-29",
     "TCB": "2026-09-29",
-    "VIC": "2026-12-12",
+    "VIC": "2026-12-14",
     "PC1": "2026-09-29",
     "VRE": "2026-09-29",
     "VND": "2026-09-29",
@@ -16,47 +16,32 @@
     "KDH": "2026-09-29",
     "VHM": "2026-09-29",
     "CTG": "2026-09-29",
-    "VCI": "2026-12-12",
+    "VCI": "2026-12-14",
     "GMD": "2026-09-29",
     "PVS": "2026-09-29",
-    "VIB": "2026-12-12",
+    "VIB": "2026-12-14",
     "PVD": "2026-09-29",
     "VPB": "2026-09-29",
     "HDB": "2026-09-28",
     "STB": "2026-09-29",
     "VNM": "2026-09-29",
-    "FRT": "2026-12-12",
+    "FRT": "2026-12-14",
     "HCM": "2026-09-29",
     "DPM": "2026-09-29",
     "SHS": "2026-09-29",
     "DCM": "2026-09-29",
     "DXG": "2026-09-23",
-    "SSI": "2026-12-09",
+    "SSI": "2026-12-14",
     "DGC": "2026-12-12"
   },
   "accuracy_stats": {
     "ACB": {
-      "total_predictions": 27,
-      "accuracy": 0.37,
-      "recent_5_accuracy": 0.2,
-      "avg_pnl_pct": -0.595,
-      "trend": "declining",
+      "total_predictions": 30,
+      "accuracy": 0.367,
+      "recent_5_accuracy": 0.4,
+      "avg_pnl_pct": -0.602,
+      "trend": "improving",
       "last_5": [
-        {
-          "date": "2026-11-25",
-          "correct": false,
-          "pnl": -0.759
-        },
-        {
-          "date": "2026-11-27",
-          "correct": false,
-          "pnl": -0.513
-        },
-        {
-          "date": "2026-12-01",
-          "correct": false,
-          "pnl": -2.551
-        },
         {
           "date": "2026-12-03",
           "correct": false,
@@ -66,133 +51,133 @@
           "date": "2026-12-04",
           "correct": true,
           "pnl": 1.259
+        },
+        {
+          "date": "2026-12-08",
+          "correct": false,
+          "pnl": -1.493
+        },
+        {
+          "date": "2026-12-09",
+          "correct": false,
+          "pnl": -1.0
+        },
+        {
+          "date": "2026-12-11",
+          "correct": true,
+          "pnl": 0.503
         }
       ]
     },
     "DGC": {
-      "total_predictions": 12,
-      "accuracy": 0.167,
-      "recent_5_accuracy": 0.4,
-      "avg_pnl_pct": -2.09,
+      "total_predictions": 16,
+      "accuracy": 0.312,
+      "recent_5_accuracy": 0.6,
+      "avg_pnl_pct": -1.378,
       "trend": "improving",
       "last_5": [
-        {
-          "date": "2026-11-19",
-          "correct": true,
-          "pnl": 3.931
-        },
-        {
-          "date": "2026-11-26",
-          "correct": true,
-          "pnl": 1.292
-        },
-        {
-          "date": "2026-11-27",
-          "correct": false,
-          "pnl": -1.495
-        },
-        {
-          "date": "2026-11-30",
-          "correct": false,
-          "pnl": -12.667
-        },
         {
           "date": "2026-12-04",
           "correct": false,
           "pnl": 0.0
+        },
+        {
+          "date": "2026-12-07",
+          "correct": true,
+          "pnl": 1.355
+        },
+        {
+          "date": "2026-12-08",
+          "correct": false,
+          "pnl": -0.444
+        },
+        {
+          "date": "2026-12-09",
+          "correct": true,
+          "pnl": 1.815
+        },
+        {
+          "date": "2026-12-10",
+          "correct": true,
+          "pnl": 0.298
         }
       ]
     },
     "FRT": {
-      "total_predictions": 21,
-      "accuracy": 0.381,
-      "recent_5_accuracy": 0.2,
-      "avg_pnl_pct": -0.881,
+      "total_predictions": 26,
+      "accuracy": 0.308,
+      "recent_5_accuracy": 0.0,
+      "avg_pnl_pct": -1.126,
       "trend": "declining",
       "last_5": [
         {
-          "date": "2026-11-20",
+          "date": "2026-12-07",
           "correct": false,
-          "pnl": -0.937
+          "pnl": -5.158
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-12-08",
           "correct": false,
-          "pnl": 0.0
+          "pnl": -3.418
         },
         {
-          "date": "2026-11-26",
-          "correct": true,
-          "pnl": 1.231
+          "date": "2026-12-09",
+          "correct": false,
+          "pnl": -0.261
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-12-10",
           "correct": false,
-          "pnl": -6.475
+          "pnl": -0.909
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-11",
           "correct": false,
-          "pnl": -4.705
+          "pnl": -1.038
         }
       ]
     },
     "MBB": {
-      "total_predictions": 24,
-      "accuracy": 0.458,
-      "recent_5_accuracy": 0.2,
-      "avg_pnl_pct": 0.467,
+      "total_predictions": 29,
+      "accuracy": 0.448,
+      "recent_5_accuracy": 0.4,
+      "avg_pnl_pct": 0.34,
       "trend": "declining",
       "last_5": [
         {
-          "date": "2026-11-27",
+          "date": "2026-12-07",
           "correct": false,
-          "pnl": -3.39
+          "pnl": -1.081
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-08",
           "correct": false,
-          "pnl": -0.824
+          "pnl": -0.813
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-09",
           "correct": false,
-          "pnl": -1.093
+          "pnl": -0.813
         },
         {
-          "date": "2026-12-03",
-          "correct": false,
-          "pnl": -0.539
-        },
-        {
-          "date": "2026-12-04",
+          "date": "2026-12-10",
           "correct": true,
-          "pnl": 0.545
+          "pnl": 1.081
+        },
+        {
+          "date": "2026-12-11",
+          "correct": true,
+          "pnl": 0.272
         }
       ]
     },
     "SSI": {
-      "total_predictions": 26,
-      "accuracy": 0.538,
-      "recent_5_accuracy": 0.8,
-      "avg_pnl_pct": -0.023,
-      "trend": "improving",
+      "total_predictions": 29,
+      "accuracy": 0.483,
+      "recent_5_accuracy": 0.4,
+      "avg_pnl_pct": -0.242,
+      "trend": "declining",
       "last_5": [
-        {
-          "date": "2026-11-26",
-          "correct": true,
-          "pnl": 1.036
-        },
-        {
-          "date": "2026-11-27",
-          "correct": false,
-          "pnl": -1.058
-        },
-        {
-          "date": "2026-11-30",
-          "correct": true,
-          "pnl": 0.794
-        },
         {
           "date": "2026-12-01",
           "correct": true,
@@ -202,65 +187,65 @@
           "date": "2026-12-04",
           "correct": true,
           "pnl": 0.8
+        },
+        {
+          "date": "2026-12-07",
+          "correct": false,
+          "pnl": -2.926
+        },
+        {
+          "date": "2026-12-10",
+          "correct": false,
+          "pnl": -2.406
+        },
+        {
+          "date": "2026-12-11",
+          "correct": false,
+          "pnl": -1.084
         }
       ]
     },
     "VCI": {
-      "total_predictions": 17,
-      "accuracy": 0.412,
-      "recent_5_accuracy": 0.8,
-      "avg_pnl_pct": -1.429,
-      "trend": "improving",
+      "total_predictions": 22,
+      "accuracy": 0.409,
+      "recent_5_accuracy": 0.4,
+      "avg_pnl_pct": -1.286,
+      "trend": "declining",
       "last_5": [
         {
-          "date": "2026-11-18",
+          "date": "2026-12-07",
           "correct": true,
-          "pnl": 2.842
+          "pnl": 5.42
         },
         {
-          "date": "2026-11-19",
-          "correct": true,
-          "pnl": 0.529
-        },
-        {
-          "date": "2026-11-20",
-          "correct": true,
-          "pnl": 0.529
-        },
-        {
-          "date": "2026-11-23",
-          "correct": true,
-          "pnl": 0.535
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-08",
           "correct": false,
-          "pnl": -0.813
+          "pnl": -4.121
+        },
+        {
+          "date": "2026-12-09",
+          "correct": true,
+          "pnl": 0.287
+        },
+        {
+          "date": "2026-12-10",
+          "correct": false,
+          "pnl": -3.056
+        },
+        {
+          "date": "2026-12-11",
+          "correct": false,
+          "pnl": -2.514
         }
       ]
     },
     "VIB": {
-      "total_predictions": 19,
-      "accuracy": 0.579,
-      "recent_5_accuracy": 0.8,
-      "avg_pnl_pct": 0.342,
-      "trend": "improving",
+      "total_predictions": 22,
+      "accuracy": 0.5,
+      "recent_5_accuracy": 0.2,
+      "avg_pnl_pct": 0.103,
+      "trend": "declining",
       "last_5": [
-        {
-          "date": "2026-11-18",
-          "correct": true,
-          "pnl": 2.545
-        },
-        {
-          "date": "2026-11-19",
-          "correct": true,
-          "pnl": 0.372
-        },
-        {
-          "date": "2026-11-20",
-          "correct": true,
-          "pnl": 0.741
-        },
         {
           "date": "2026-11-27",
           "correct": false,
@@ -270,21 +255,31 @@
           "date": "2026-12-03",
           "correct": true,
           "pnl": 1.509
+        },
+        {
+          "date": "2026-12-07",
+          "correct": false,
+          "pnl": -1.908
+        },
+        {
+          "date": "2026-12-08",
+          "correct": false,
+          "pnl": -1.533
+        },
+        {
+          "date": "2026-12-09",
+          "correct": false,
+          "pnl": -0.772
         }
       ]
     },
     "VIC": {
-      "total_predictions": 21,
-      "accuracy": 0.571,
-      "recent_5_accuracy": 0.0,
-      "avg_pnl_pct": 1.19,
+      "total_predictions": 22,
+      "accuracy": 0.591,
+      "recent_5_accuracy": 0.2,
+      "avg_pnl_pct": 1.31,
       "trend": "declining",
       "last_5": [
-        {
-          "date": "2026-11-27",
-          "correct": false,
-          "pnl": 0.0
-        },
         {
           "date": "2026-11-30",
           "correct": false,
@@ -304,34 +299,39 @@
           "date": "2026-12-04",
           "correct": false,
           "pnl": -0.636
+        },
+        {
+          "date": "2026-12-07",
+          "correct": true,
+          "pnl": 3.814
         }
       ]
     },
     "_overall": {
-      "total": 167,
-      "accuracy": 0.449,
-      "avg_pnl": -0.251,
-      "win_rate": 0.449,
+      "total": 196,
+      "accuracy": 0.429,
+      "avg_pnl": -0.325,
+      "win_rate": 0.429,
       "epoch": 2
     }
   },
-  "updated_at": "2026-12-12T09:01:53.591725",
+  "updated_at": "2026-12-14T16:03:06.513239",
   "last_trained_lstm": {
     "HDB": "2026-08-07",
     "SHS": "2026-09-29",
     "ACB": "2026-12-12",
     "PVD": "2026-09-29",
     "POW": "2026-07-31",
-    "VIC": "2026-12-12",
+    "VIC": "2026-12-14",
     "PC1": "2026-07-24",
     "VHM": "2026-09-29",
     "VND": "2026-09-28",
     "STB": "2026-08-07",
-    "FRT": "2026-11-28",
+    "FRT": "2026-12-14",
     "DPM": "2026-09-24",
     "CTG": "2026-09-07",
     "MBB": "2026-12-12",
-    "VIB": "2026-10-28",
+    "VIB": "2026-12-14",
     "SSI": "2026-12-02",
     "VCI": "2026-11-21",
     "DGC": "2026-11-28"
