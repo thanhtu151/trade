@@ -2,16 +2,16 @@
   "status": "idle",
   "message": "AI tự động đã phân tích xong",
   "detail": "Hoàn tất 50 mã trong training watchlist",
-  "updated_at": "2026-12-15T20:49:08.423019+00:00",
+  "updated_at": "2026-12-15T21:52:59.136753+00:00",
   "version": 1,
   "tasks": {
     "heal": {
       "consecutive_failures": 0,
       "state": "success",
-      "last_update": "2026-12-15T20:49:08.423019+00:00",
-      "run_id": "49643443856",
+      "last_update": "2026-12-15T21:52:59.136753+00:00",
+      "run_id": "49656369460",
       "last_error": null,
-      "last_success": "2026-12-15T20:49:08.423019+00:00"
+      "last_success": "2026-12-15T21:52:59.136753+00:00"
     },
     "prep": {
       "consecutive_failures": 0,
@@ -42,11 +42,12 @@
     },
     "trade": {
       "consecutive_failures": 0,
-      "state": "success",
-      "last_update": "2026-12-15T02:21:42.328326+00:00",
-      "run_id": "49445873556",
+      "state": "blocked",
+      "last_update": "2026-12-15T21:52:59.063180+00:00",
+      "run_id": "49656369460",
       "last_error": null,
-      "last_success": "2026-12-15T02:21:42.328326+00:00"
+      "last_success": "2026-12-15T02:21:42.328326+00:00",
+      "blocked_reason": "outside trading session (late run)"
     },
     "eod": {
       "consecutive_failures": 0,
