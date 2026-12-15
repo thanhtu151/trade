@@ -1,50 +1,5 @@
 [
   {
-    "ticker": "VNM",
-    "date": "2026-09-11",
-    "time": "2026-09-11T13:37:18.347073",
-    "market_data": {
-      "price": 59.9,
-      "rsi": 31.4,
-      "macd_bull": false,
-      "vol_ratio": 0.92,
-      "score": 3.5,
-      "ensemble_signal": "tăng mạnh",
-      "weekly_trend": "sideways",
-      "news_sentiment": 0.0,
-      "market_regime": "UNKNOWN",
-      "cash_available": 1924285.0
-    },
-    "bull_case": {
-      "stance": "BULL",
-      "confidence": 50,
-      "top_3_reasons": [
-        "Không đủ data"
-      ],
-      "summary": "Bull case không xác định"
-    },
-    "bear_case": {
-      "stance": "BEAR",
-      "confidence": 50,
-      "top_3_risks": [
-        "Không đủ data"
-      ],
-      "summary": "Bear case không xác định"
-    },
-    "final_decision": {
-      "action": "GIỮ",
-      "confidence": 30,
-      "position_size_pct": 0,
-      "agreed_with": "neither",
-      "key_reason": "Không đủ thông tin để quyết định"
-    },
-    "elapsed_sec": 1.0,
-    "outcome": "neutral",
-    "reflection": "",
-    "pnl_pct": -1.0,
-    "actual_price_3d": 59.3
-  },
-  {
     "ticker": "GMD",
     "date": "2026-09-14",
     "time": "2026-09-14T13:55:15.557548",
@@ -5982,6 +5937,80 @@
       "key_reason": "Ensemble dự báo tăng mạnh và weekly trend đang uptrend"
     },
     "elapsed_sec": 9.8,
+    "outcome": null,
+    "reflection": null
+  },
+  {
+    "ticker": "VIC",
+    "date": "2026-12-15",
+    "time": "2026-12-15T08:32:58.157950",
+    "market_data": {
+      "price": 245000.0,
+      "rsi": 49.3,
+      "macd_bull": true,
+      "vol_ratio": 0.85,
+      "score": 3.0,
+      "ensemble_signal": "không rõ",
+      "weekly_trend": "uptrend",
+      "news_sentiment": 0.0,
+      "market_regime": "UNKNOWN",
+      "cash_available": 100000000.0
+    },
+    "bull_case": {
+      "stance": "BULL",
+      "decision": "GIỮ",
+      "confidence": 45,
+      "reasons": [
+        "MACD bullish đồng thời xu hướng tuần đang uptrend tạo khả năng tăng giá tiềm năng",
+        "Stage1 score chỉ 3/7 và khối lượng 0.8x TB20 cho thấy tín hiệu chưa mạnh"
+      ],
+      "risks": [
+        "Khối lượng giao dịch yếu có thể không hỗ trợ xu hướng lên",
+        "RSI 49.3 gần mức trung bình, dễ chuyển sang xu hướng giảm nếu không có lực mua mạnh"
+      ],
+      "top_3_reasons": [
+        "MACD bullish đồng thời xu hướng tuần đang uptrend tạo khả năng tăng giá tiềm năng",
+        "Stage1 score chỉ 3/7 và khối lượng 0.8x TB20 cho thấy tín hiệu chưa mạnh"
+      ],
+      "summary": "MACD bullish đồng thời xu hướng tuần đang uptrend tạo khả năng tăng giá tiềm năng"
+    },
+    "bear_case": {
+      "stance": "BEAR",
+      "decision": "BÁN",
+      "confidence": 45,
+      "reasons": [
+        "Khối lượng 0.8x TB20 yếu, không xác nhận tín hiệu MACD bullish",
+        "Stage1 score chỉ 3/7, cho thấy sức mạnh kỹ thuật yếu",
+        "RSI 49.3 gần mức trung lập, không hỗ trợ xu hướng tăng mạnh"
+      ],
+      "risks": [
+        "Weekly trend đang ở uptrend có thể duy trì giá"
+      ],
+      "top_3_risks": [
+        "Khối lượng 0.8x TB20 yếu, không xác nhận tín hiệu MACD bullish",
+        "Stage1 score chỉ 3/7, cho thấy sức mạnh kỹ thuật yếu",
+        "RSI 49.3 gần mức trung lập, không hỗ trợ xu hướng tăng mạnh"
+      ],
+      "summary": "Khối lượng 0.8x TB20 yếu, không xác nhận tín hiệu MACD bullish"
+    },
+    "final_decision": {
+      "decision": "GIỮ",
+      "confidence": 52,
+      "reasons": [
+        "MACD bullish nhưng khối lượng 0.8x TB20 yếu, không đủ xác nhận xu hướng lên",
+        "Stage1 score chỉ 3/7 cho thấy sức mạnh kỹ thuật yếu",
+        "RSI 49.3 ở mức trung bình, dễ chuyển sang xu hướng giảm nếu không có lực mua mạnh"
+      ],
+      "risks": [
+        "Khối lượng giao dịch yếu có thể không hỗ trợ giá và gây giảm mạnh",
+        "Weekly trend uptrend có thể đảo chiều nhanh nếu áp lực bán tăng",
+        "MACD có thể mất đà nếu không có tăng volume hỗ trợ"
+      ],
+      "action": "GIỮ",
+      "agreed_with": "neither",
+      "key_reason": "MACD bullish nhưng khối lượng 0.8x TB20 yếu, không đủ xác nhận xu hướng lên"
+    },
+    "elapsed_sec": 3.5,
     "outcome": null,
     "reflection": null
   }
