@@ -8171,5 +8171,41 @@
     "logged_at": "2026-12-15T08:33:23.690735",
     "resolved": false,
     "ledger_epoch": 2
+  },
+  "MBB_2026-12-16": {
+    "id": "MBB_2026-12-16",
+    "ticker": "MBB",
+    "date": "2026-12-16",
+    "predicted_direction": -1,
+    "predicted_price": 18350.0,
+    "confidence": 30.0,
+    "source": "two_stage",
+    "notes": "stage1_score=0.0 llm=skip",
+    "entry_price": 18350.0,
+    "actual_price_3d": null,
+    "actual_direction": null,
+    "correct": null,
+    "pnl_pct": null,
+    "logged_at": "2026-12-16T03:48:56.226032",
+    "resolved": false,
+    "ledger_epoch": 2
+  },
+  "ACB_2026-12-16": {
+    "id": "ACB_2026-12-16",
+    "ticker": "ACB",
+    "date": "2026-12-16",
+    "predicted_direction": -1,
+    "predicted_price": 19900.0,
+    "confidence": 40.1,
+    "source": "two_stage",
+    "notes": "stage1_score=0.0 llm=skip",
+    "entry_price": 19900.0,
+    "actual_price_3d": null,
+    "actual_direction": null,
+    "correct": null,
+    "pnl_pct": null,
+    "logged_at": "2026-12-16T03:49:00.994920",
+    "resolved": false,
+    "ledger_epoch": 2
   }
 }
