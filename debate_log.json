@@ -5937,8 +5937,10 @@
       "key_reason": "Ensemble dự báo tăng mạnh và weekly trend đang uptrend"
     },
     "elapsed_sec": 9.8,
-    "outcome": null,
-    "reflection": null
+    "outcome": "incorrect",
+    "reflection": "Khi tín hiệu kỹ thuật yếu (score thấp) thì nên giảm tỷ trọng hoặc bỏ qua giao dịch, không chỉ dựa vào dự báo tăng mạnh.",
+    "pnl_pct": -1.1,
+    "actual_price_3d": 152500.0
   },
   {
     "ticker": "VIC",
