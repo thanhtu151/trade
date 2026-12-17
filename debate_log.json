@@ -1,50 +1,5 @@
 [
   {
-    "ticker": "GMD",
-    "date": "2026-09-14",
-    "time": "2026-09-14T13:55:15.557548",
-    "market_data": {
-      "price": 73.6,
-      "rsi": 33.3,
-      "macd_bull": false,
-      "vol_ratio": 0.31,
-      "score": 3.5,
-      "ensemble_signal": "không rõ",
-      "weekly_trend": "sideways",
-      "news_sentiment": 0.0,
-      "market_regime": "UNKNOWN",
-      "cash_available": 20269025.0
-    },
-    "bull_case": {
-      "stance": "BULL",
-      "confidence": 50,
-      "top_3_reasons": [
-        "Không đủ data"
-      ],
-      "summary": "Bull case không xác định"
-    },
-    "bear_case": {
-      "stance": "BEAR",
-      "confidence": 50,
-      "top_3_risks": [
-        "Không đủ data"
-      ],
-      "summary": "Bear case không xác định"
-    },
-    "final_decision": {
-      "action": "GIỮ",
-      "confidence": 30,
-      "position_size_pct": 0,
-      "agreed_with": "neither",
-      "key_reason": "Không đủ thông tin để quyết định"
-    },
-    "elapsed_sec": 1.0,
-    "outcome": "neutral",
-    "reflection": "",
-    "pnl_pct": 4.08,
-    "actual_price_3d": 76.6
-  },
-  {
     "ticker": "FRT",
     "date": "2026-09-14",
     "time": "2026-09-14T13:55:25.880729",
@@ -6013,6 +5968,76 @@
       "key_reason": "MACD bullish nhưng khối lượng 0.8x TB20 yếu, không đủ xác nhận xu hướng lên"
     },
     "elapsed_sec": 3.5,
+    "outcome": null,
+    "reflection": null
+  },
+  {
+    "ticker": "DGC",
+    "date": "2026-12-17",
+    "time": "2026-12-17T08:32:51.689772",
+    "market_data": {
+      "price": 33700.0,
+      "rsi": 70.7,
+      "macd_bull": true,
+      "vol_ratio": 1.95,
+      "score": 3.0,
+      "ensemble_signal": "tăng mạnh",
+      "weekly_trend": "uptrend",
+      "news_sentiment": 0.0,
+      "market_regime": "UNKNOWN",
+      "cash_available": 100000000.0
+    },
+    "bull_case": {
+      "stance": "BULL",
+      "decision": "MUA",
+      "confidence": 65,
+      "reasons": [
+        "Ensemble dự báo tăng mạnh cùng xu hướng weekly uptrend\",\"MACD bullish và volume 1.9x TB20 xác nhận áp lực mua mạnh\",\"Giá hiện đang ở mức 33,700 VND, vẫn còn không vượt quá mức quá mua nghiêm trọng\""
+      ],
+      "risks": [
+        "RSI 70.7 gần mức quá mua có thể gây điều chỉnh ngắn hạn",
+        "Nếu giá tiếp tục tăng và vượt mức quá mua, áp lực bán sẽ xuất hiện"
+      ],
+      "top_3_reasons": [
+        "Ensemble dự báo tăng mạnh cùng xu hướng weekly uptrend\",\"MACD bullish và volume 1.9x TB20 xác nhận áp lực mua mạnh\",\"Giá hiện đang ở mức 33,700 VND, vẫn còn không vượt quá mức quá mua nghiêm trọng\""
+      ],
+      "summary": "Ensemble dự báo tăng mạnh cùng xu hướng weekly uptrend\",\"MACD bullish và volume 1.9x TB20 xác nhận áp lực mua mạnh\",\"Giá hiện đang ở mức 33,700 VND, vẫn còn không vượt quá mức quá mua nghiêm trọng\""
+    },
+    "bear_case": {
+      "stance": "BEAR",
+      "decision": "BÁN",
+      "confidence": 60,
+      "reasons": [
+        "RSI 70.7 cho thấy quá mua, tăng nguy cơ đảo chiều giá",
+        "Stage1 score chỉ 3/7 phản ánh tín hiệu kỹ thuật yếu và không đủ hỗ trợ"
+      ],
+      "risks": [
+        "MACD bullish và khối lượng giao dịch 1.9x TB20 có thể duy trì đà tăng ngắn hạn",
+        "Xu hướng tuần đang lên và regime không xác định có thể hỗ trợ giá tiếp tục"
+      ],
+      "top_3_risks": [
+        "RSI 70.7 cho thấy quá mua, tăng nguy cơ đảo chiều giá",
+        "Stage1 score chỉ 3/7 phản ánh tín hiệu kỹ thuật yếu và không đủ hỗ trợ"
+      ],
+      "summary": "RSI 70.7 cho thấy quá mua, tăng nguy cơ đảo chiều giá"
+    },
+    "final_decision": {
+      "decision": "GIỮ",
+      "confidence": 58,
+      "reasons": [
+        "Ensemble dự báo tăng mạnh và MACD bullish hỗ trợ xu hướng tăng ngắn hạn",
+        "RSI 70.7 gần mức quá mua, tăng rủi ro điều chỉnh ngắn hạn",
+        "Risk/Reward ước tính khoảng 1.4, dưới ngưỡng 1.5"
+      ],
+      "risks": [
+        "Nếu giá vượt mức quá mua, áp lực bán sẽ gia tăng",
+        "Weekly uptrend không chắc chắn do regime UNKNOWN"
+      ],
+      "action": "GIỮ",
+      "agreed_with": "neither",
+      "key_reason": "Ensemble dự báo tăng mạnh và MACD bullish hỗ trợ xu hướng tăng ngắn hạn"
+    },
+    "elapsed_sec": 3.7,
     "outcome": null,
     "reflection": null
   }
