@@ -2,16 +2,16 @@
   "status": "idle",
   "message": "AI tự động đã phân tích xong",
   "detail": "Hoàn tất 50 mã trong training watchlist",
-  "updated_at": "2026-12-18T06:04:15.879456+00:00",
+  "updated_at": "2026-12-18T07:01:16.124106+00:00",
   "version": 1,
   "tasks": {
     "heal": {
       "consecutive_failures": 0,
       "state": "success",
-      "last_update": "2026-12-18T06:04:15.879456+00:00",
-      "run_id": "50236816400",
+      "last_update": "2026-12-18T07:01:16.124106+00:00",
+      "run_id": "50244432271",
       "last_error": null,
-      "last_success": "2026-12-18T06:04:15.879456+00:00"
+      "last_success": "2026-12-18T07:01:16.124106+00:00"
     },
     "prep": {
       "consecutive_failures": 0,
@@ -24,9 +24,9 @@
     "analysis": {
       "consecutive_failures": 0,
       "state": "success",
-      "last_update": "2026-12-18T01:33:16.662727+00:00",
-      "run_id": "50201658557",
-      "last_success": "2026-12-18T01:33:16.662727+00:00",
+      "last_update": "2026-12-18T07:01:16.063792+00:00",
+      "run_id": "50244432271",
+      "last_success": "2026-12-18T07:01:16.063792+00:00",
       "last_error": null
     },
     "rebacktest": {
