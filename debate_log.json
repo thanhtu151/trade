@@ -5923,8 +5923,10 @@
       "key_reason": "MACD bullish nhưng khối lượng 0.8x TB20 yếu, không đủ xác nhận xu hướng lên"
     },
     "elapsed_sec": 3.5,
-    "outcome": null,
-    "reflection": null
+    "outcome": "neutral",
+    "reflection": "Khi giữ vị thế trung tính, cần cân nhắc kết hợp thêm khối lượng và các chỉ báo khác để tránh phụ thuộc quá mức vào MACD.",
+    "pnl_pct": -0.82,
+    "actual_price_3d": 243000.0
   },
   {
     "ticker": "DGC",
